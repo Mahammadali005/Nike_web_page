@@ -1,6 +1,22 @@
  # Nike_web_page
+ 
+Welcome to Shoe Showcase Catalog, a sleek, visually driven web gallery that highlights sneaker models in beautiful detail. Designed with HTML and CSS, this project focuses on simplicity, style, and usability. Whether you're a sneakerhead, designer, or developer, this catalog puts the spotlight on what matters most — the shoes.
 
-A short, catchy description of this project.
+Key features include:
+
+Clean, modern layout using HTML5 and CSS3
+
+Responsive grid of product cards so the catalogue looks great on mobile, tablet, and desktop
+
+High-quality shoe images with crisp detail and color fidelity
+
+Intuitive navigation and filtering (search, sort, by size/color) to help users find what they’re looking for fast
+
+Hover or active states on product cards to improve interaction feedback
+
+Simple but polished UI design (consistent typography, spacing, color scheme)
+
+Structured/separated code (HTML structure, CSS styling) to allow easy customization and maintenance
 
 ---
 
