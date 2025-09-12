@@ -13,7 +13,7 @@ Here are some examples of the shoes/styles used in this project:
 | Air Max 1 LX | ![Air Max 1 LX](images/air-max-1-lx-shoes.png) |
 | Air Peg 2K5 | ![Air Peg 2K5](images/air-peg-2k5-shoes.png) |
 | Lunar Roam | ![Lunar Roam](images/lunar-roam-shoes.png) |
-| NOCTA Glide | ![NOCTA Glide](images/nike-logo-0.png) |
+| NOCTA Glide | ![NOCTA Glide](images/nocta-glide-shoes.png) |
 | Terminator High | ![Terminator High](images/nocta-glide-shoes.png) |
 
 ---
@@ -42,8 +42,7 @@ Describe what the project is. Example:
 Step by step instructions to get this running locally:
 
 ```bash
-git clone https://github.com/your_username/your_repo_name.git
-cd your_repo_name
-npm install         # or yarn / pip / etc.
-npm start           # or how to run the project
+git clone https://github.com/Mahammadali005/Nike_web_page.git
+cd Nike_web_page
+
 
