@@ -4,20 +4,6 @@ A short, catchy description of this project.
 
 ---
 
-## 📸 Screenshots
-
-Here are some examples of the shoes/styles used in this project:
-
-| Model | Image |
-|---|---|
-| Air Max 1 LX | ![Air Max 1 LX](images/air-max-1-lx-shoes.png) |
-| Air Peg 2K5 | ![Air Peg 2K5](images/air-peg-2k5-shoes.png) |
-| Lunar Roam | ![Lunar Roam](images/lunar-roam-shoes.png) |
-| NOCTA Glide | ![NOCTA Glide](images/nocta-glide-shoes.png) |
-| Terminator High | ![Terminator High](images/nocta-glide-shoes.png) |
-
----
-
 ##  Sample Product Card (HTML)
 <!DOCTYPE html>
 <html lang="en">
